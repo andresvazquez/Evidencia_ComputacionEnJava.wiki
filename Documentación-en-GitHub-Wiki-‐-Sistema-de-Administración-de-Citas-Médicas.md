@@ -37,6 +37,7 @@ El reto es pensar en otras clases, tanto abstractas como concretas, así́ como 
 3. Pseudocódigo 
 Con base en el diagrama, traducirlo a pseudocódigo. Si es necesario, mejorar el diagrama de flujo. 
 
+//Inicia pseudocodigo
 Proceso AdministracionCitas
 
 // Declaración de listas para almacenar objetos de tipo Doctor, Paciente y Cita
@@ -162,6 +163,7 @@ Fin Función
 Función salir()
     // Implementa la lógica para salir del programa
 Fin Función
+
 Se describe desde la declaración de listas y variable de control de inicio de sesión. Se incluyen las definiciones de las funciones.
 La función principal (Main) se encarga de cargar los datos existentes, mostrar un menú con diversas opciones y ejecutar las acciones correspondientes según la elección del usuario. Cada opción del menú llama a una función específica para llevar a cabo tareas como iniciar sesión de administrador, registrar doctores y pacientes, crear citas médicas, y mostrar citas por doctor o paciente. También incluye funciones para cerrar sesión y salir del programa.
 
