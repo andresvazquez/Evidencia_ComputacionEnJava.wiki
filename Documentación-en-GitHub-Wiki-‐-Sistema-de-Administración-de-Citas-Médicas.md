@@ -36,6 +36,7 @@ El reto es pensar en otras clases, tanto abstractas como concretas, así́ como 
 
 3. Pseudocódigo 
 Con base en el diagrama, traducirlo a pseudocódigo. Si es necesario, mejorar el diagrama de flujo. 
+
 Proceso AdministracionCitas
 
 // Declaración de listas para almacenar objetos de tipo Doctor, Paciente y Cita
