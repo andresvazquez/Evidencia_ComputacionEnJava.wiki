@@ -37,132 +37,132 @@ El reto es pensar en otras clases, tanto abstractas como concretas, así́ como 
 3. Pseudocódigo 
 Con base en el diagrama, traducirlo a pseudocódigo. Si es necesario, mejorar el diagrama de flujo. 
 
-`//Inicia pseudocodigo`
-`Proceso AdministracionCitas`
+**__````//Inicia pseudocodigo````__**
+**__````Proceso AdministracionCitas````__**
 
-`// Declaración de listas para almacenar objetos de tipo Doctor, Paciente y Cita`
-`Lista Doctores`
-`Lista Pacientes`
-`Lista Citas`
-`Lista Administradores`
+**__````// Declaración de listas para almacenar objetos de tipo Doctor, Paciente y Cita````__**
+**__````Lista Doctores````__**
+**__````Lista Pacientes````__**
+**__````Lista Citas````__**
+**__````Lista Administradores````__**
 
-`// Variable booleana para controlar la sesión del administrador`
-`sesionIniciada = Falso`
+**__````// Variable booleana para controlar la sesión del administrador````__**
+**__````sesionIniciada = Falso````__**
 
-`// Función para cargar datos previos desde archivos CSV o JSON`
-`Función cargarDatosDesdeArchivos()`
-    `// Implementa la lógica para cargar datos si existen`
-`Fin Función`
+**__````// Función para cargar datos previos desde archivos CSV o JSON````__**
+**__````Función cargarDatosDesdeArchivos()````__**
+    **__````// Implementa la lógica para cargar datos si existen````__**
+**__````Fin Función````__**
 
-`// Función para guardar datos en archivos CSV o JSON`
-`Función guardarDatosEnArchivos()`
-    `// Implementa la lógica para guardar datos`
-`Fin Función`
+**__````// Función para guardar datos en archivos CSV o JSON````__**
+**__````Función guardarDatosEnArchivos()````__**
+    **__````// Implementa la lógica para guardar datos````__**
+**__````Fin Función````__**
 
-`Main`
-	`//Cargar datos existentes`
-`Llamar cargarDatosDesdeArchivos()`
+**__````Main````__**
+	**__````//Cargar datos existentes````__**
+**__````Llamar cargarDatosDesdeArchivos()````__**
 
-`// Mientras no se seleccione la opción de salir`
-`Repetir`
-    	`// Mostrar menú principal`
-    	`Mostrar "Menú Principal"`
-   	`Mostrar "1. Iniciar Sesión de Administrador"`
-   	`Mostrar "2. Registrar Doctor"`
-    	`Mostrar "3. Registrar Paciente"`
-    	`Mostrar "4. Crear Cita"`
-    	`Mostrar "5. Mostrar Citas por Doctor"`
-    	`Mostrar "6. Mostrar Citas por Paciente"`
-    	`Mostrar "7. Cerrar Sesión de Administrador"`
-    	`Mostrar "8. Salir"`
+**__````// Mientras no se seleccione la opción de salir````__**
+**__````Repetir````__**
+    	**__````// Mostrar menú principal````__**
+    	**__````Mostrar "Menú Principal"````__**
+   	**__````Mostrar "1. Iniciar Sesión de Administrador"````__**
+   	**__````Mostrar "2. Registrar Doctor"````__**
+    	**__````Mostrar "3. Registrar Paciente"````__**
+    	**__````Mostrar "4. Crear Cita"````__**
+    	**__````Mostrar "5. Mostrar Citas por Doctor"````__**
+    	**__````Mostrar "6. Mostrar Citas por Paciente"````__**
+    	**__````Mostrar "7. Cerrar Sesión de Administrador"````__**
+    	**__````Mostrar "8. Salir"````__**
     
-    `// Leer opción del usuario`
-    `Leer opcion`
+    **__````// Leer opción del usuario````__**
+    **__````Leer opcion````__**
     
-    `// Según la opción seleccionada`
-    `Según opcion`
-        `Caso 1:`
-            `// Llama a la función iniciarSesionAdministrador()`
-            `iniciarSesionAdministrador()`
-        `Fin Caso`
+    **__````// Según la opción seleccionada````__**
+    **__````Según opcion````__**
+        **__````Caso 1:````__**
+            **__````// Llama a la función iniciarSesionAdministrador()````__**
+            **__````iniciarSesionAdministrador()````__**
+        **__````Fin Caso````__**
         
-        `Caso 2:`
-            `// Llama a la función registrarDoctor()`
-            `registrarDoctor()`
-        `Fin Caso`
+        **__````Caso 2:````__**
+            **__````// Llama a la función registrarDoctor()````__**
+            **__````registrarDoctor()````__**
+        **__````Fin Caso````__**
         
-        `Caso 3:`
-            `// Llama a la función registrarPaciente()`
-            `registrarPaciente()`
-        `Fin Caso`
+        **__````Caso 3:````__**
+            **__````// Llama a la función registrarPaciente()````__**
+            **__````registrarPaciente()````__**
+        **__````Fin Caso````__**
         
-        `Caso 4:`
-            `// Llama a la función crearCita()`
-            `crearCita()`
-        `Fin Caso`
+        **__````Caso 4:````__**
+            **__````// Llama a la función crearCita()````__**
+            **__````crearCita()````__**
+        **__````Fin Caso````__**
         
-        `Caso 5:`
-            `// Llama a la función mostrarCitasPorDoctor()`
-            `mostrarCitasPorDoctor()`
-        `Fin Caso`
+        **__````Caso 5:````__**
+            **__````// Llama a la función mostrarCitasPorDoctor()````__**
+            **__````mostrarCitasPorDoctor()````__**
+        **__````Fin Caso````__**
         
-        `Caso 6:`
-            `// Llama a la función mostrarCitasPorPaciente()`
-            `mostrarCitasPorPaciente()`
-        `Fin Caso`
+        **__````Caso 6:````__**
+            **__````// Llama a la función mostrarCitasPorPaciente()````__**
+            **__````mostrarCitasPorPaciente()````__**
+        **__````Fin Caso````__**
         
-        `Caso 7:`
-            `// Llama a la función cerrarSesion()`
-            `cerrarSesion()`
-        `Fin Caso`
+        **__````Caso 7:````__**
+            **__````// Llama a la función cerrarSesion()````__**
+            **__````cerrarSesion()````__**
+        **__````Fin Caso````__**
         
-        `Caso 8:`
-            `// Salir del programa`
-            `Mostrar "Saliendo del programa..."`
-            `guardarDatosEnArchivos()`
-            `salir()`
-        `Fin Caso`
+        **__````Caso 8:````__**
+            **__````// Salir del programa````__**
+            **__````Mostrar "Saliendo del programa..."````__**
+            **__````guardarDatosEnArchivos()````__**
+            **__````salir()````__**
+        **__````Fin Caso````__**
         
-        `Defecto:`
-            `Mostrar "Opción no válida, por favor intente de nuevo."`
-    `Fin Según`
+        **__````Defecto:````__**
+            **__````Mostrar "Opción no válida, por favor intente de nuevo."````__**
+    **__````Fin Según````__**
     
-`Mientras opción != 8`
+**__````Mientras opción != 8````__**
 
-`Fin Proceso`
-`Fin Main`
+**__````Fin Proceso````__**
+**__````Fin Main````__**
 
-`Función iniciarSesionAdministrador()`
-    `// Implementa la lógica para iniciar sesión como administrador`
-`Fin Función`
+**__````Función iniciarSesionAdministrador()````__**
+    **__````// Implementa la lógica para iniciar sesión como administrador````__**
+**__````Fin Función````__**
 
-`Función registrarDoctor()`
-    `// Implementa la lógica para registrar un nuevo doctor`
-`Fin Función`
+**__````Función registrarDoctor()````__**
+    **__````// Implementa la lógica para registrar un nuevo doctor````__**
+**__````Fin Función````__**
 
-`Función registrarPaciente()`
-    `// Implementa la lógica para registrar un nuevo paciente`
-`Fin Función`
+**__````Función registrarPaciente()````__**
+    **__````// Implementa la lógica para registrar un nuevo paciente````__**
+**__````Fin Función````__**
 
-`Función crearCita()`
-    `// Implementa la lógica para crear una nueva cita médica`
-`Fin Función`
+**__````Función crearCita()````__**
+    **__````// Implementa la lógica para crear una nueva cita médica````__**
+**__````Fin Función````__**
 
-`Función mostrarCitasPorDoctor()`
-    `// Implementa la lógica para mostrar citas por doctor`
-`Fin Función`
+**__````Función mostrarCitasPorDoctor()````__**
+    **__````// Implementa la lógica para mostrar citas por doctor````__**
+**__````Fin Función````__**
 
-`Función mostrarCitasPorPaciente()`
-    `// Implementa la lógica para mostrar citas por paciente`
-`Fin Función`
+**__````Función mostrarCitasPorPaciente()````__**
+    **__````// Implementa la lógica para mostrar citas por paciente````__**
+**__````Fin Función````__**
 
-`Función cerrarSesion()`
-    `// Implementa la lógica para cerrar la sesión del administrador`
-`Fin Función`
+**__````Función cerrarSesion()````__**
+    **__````// Implementa la lógica para cerrar la sesión del administrador````__**
+**__````Fin Función````__**
 
-`Función salir()`
-    `// Implementa la lógica para salir del programa`
-`Fin Función`
+**__````Función salir()````__**
+    **__````// Implementa la lógica para salir del programa````__**
+**__````Fin Función````__**
 
 Se describe desde la declaración de listas y variable de control de inicio de sesión. Se incluyen las definiciones de las funciones.
 La función principal (Main) se encarga de cargar los datos existentes, mostrar un menú con diversas opciones y ejecutar las acciones correspondientes según la elección del usuario. Cada opción del menú llama a una función específica para llevar a cabo tareas como iniciar sesión de administrador, registrar doctores y pacientes, crear citas médicas, y mostrar citas por doctor o paciente. También incluye funciones para cerrar sesión y salir del programa.
