@@ -37,7 +37,131 @@ El reto es pensar en otras clases, tanto abstractas como concretas, así́ como 
 3. Pseudocódigo 
 Con base en el diagrama, traducirlo a pseudocódigo. Si es necesario, mejorar el diagrama de flujo. 
 
-![image](https://github.com/andresvazquez/Evidencia_ComputacionEnJava/assets/16658391/709986ec-d5ad-4d83-8b66-2f26cd453aa3)
+Proceso AdministracionCitas
+
+// Declaración de listas para almacenar objetos de tipo Doctor, Paciente y Cita
+Lista Doctores
+Lista Pacientes
+Lista Citas
+Lista Administradores
+
+// Variable booleana para controlar la sesión del administrador
+sesionIniciada = Falso
+
+// Función para cargar datos previos desde archivos CSV o JSON
+Función cargarDatosDesdeArchivos()
+    // Implementa la lógica para cargar datos si existen
+Fin Función
+
+// Función para guardar datos en archivos CSV o JSON
+Función guardarDatosEnArchivos()
+    // Implementa la lógica para guardar datos
+Fin Función
+
+Main
+	//Cargar datos existentes
+Llamar cargarDatosDesdeArchivos()
+
+// Mientras no se seleccione la opción de salir
+Repetir
+    	// Mostrar menú principal
+    	Mostrar "Menú Principal"
+   	Mostrar "1. Iniciar Sesión de Administrador"
+   	Mostrar "2. Registrar Doctor"
+    	Mostrar "3. Registrar Paciente"
+    	Mostrar "4. Crear Cita"
+    	Mostrar "5. Mostrar Citas por Doctor"
+    	Mostrar "6. Mostrar Citas por Paciente"
+    	Mostrar "7. Cerrar Sesión de Administrador"
+    	Mostrar "8. Salir"
+    
+    // Leer opción del usuario
+    Leer opcion
+    
+    // Según la opción seleccionada
+    Según opcion
+        Caso 1:
+            // Llama a la función iniciarSesionAdministrador()
+            iniciarSesionAdministrador()
+        Fin Caso
+        
+        Caso 2:
+            // Llama a la función registrarDoctor()
+            registrarDoctor()
+        Fin Caso
+        
+        Caso 3:
+            // Llama a la función registrarPaciente()
+            registrarPaciente()
+        Fin Caso
+        
+        Caso 4:
+            // Llama a la función crearCita()
+            crearCita()
+        Fin Caso
+        
+        Caso 5:
+            // Llama a la función mostrarCitasPorDoctor()
+            mostrarCitasPorDoctor()
+        Fin Caso
+        
+        Caso 6:
+            // Llama a la función mostrarCitasPorPaciente()
+            mostrarCitasPorPaciente()
+        Fin Caso
+        
+        Caso 7:
+            // Llama a la función cerrarSesion()
+            cerrarSesion()
+        Fin Caso
+        
+        Caso 8:
+            // Salir del programa
+            Mostrar "Saliendo del programa..."
+            guardarDatosEnArchivos()
+            salir()
+        Fin Caso
+        
+        Defecto:
+            Mostrar "Opción no válida, por favor intente de nuevo."
+    Fin Según
+    
+Mientras opción != 8
+
+Fin Proceso
+Fin Main
+
+Función iniciarSesionAdministrador()
+    // Implementa la lógica para iniciar sesión como administrador
+Fin Función
+
+Función registrarDoctor()
+    // Implementa la lógica para registrar un nuevo doctor
+Fin Función
+
+Función registrarPaciente()
+    // Implementa la lógica para registrar un nuevo paciente
+Fin Función
+
+Función crearCita()
+    // Implementa la lógica para crear una nueva cita médica
+Fin Función
+
+Función mostrarCitasPorDoctor()
+    // Implementa la lógica para mostrar citas por doctor
+Fin Función
+
+Función mostrarCitasPorPaciente()
+    // Implementa la lógica para mostrar citas por paciente
+Fin Función
+
+Función cerrarSesion()
+    // Implementa la lógica para cerrar la sesión del administrador
+Fin Función
+
+Función salir()
+    // Implementa la lógica para salir del programa
+Fin Función
 
 
 Se describe desde la declaración de listas y variable de control de inicio de sesión. Se incluyen las definiciones de las funciones.
